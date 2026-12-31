@@ -1,10 +1,10 @@
 # Desigualdad en el mercado de trabajo español por región de nacimiento
 
-### Análisis sociológico y estadístico | EPA 2025
+### Análisis sociológico y estadístico | EPA, primer trimestre de 2025
 
 ## Descripción del proyecto
 
-Esta investigación analiza las desigualdades en el mercado de trabajo español según la región de nacimiento de la población, utilizando datos de la Encuesta de Población Activa (EPA) de 2025.
+Esta investigación analiza las desigualdades en el mercado de trabajo español según la región de nacimiento de la población, utilizando microdatos de la Encuesta de Población Activa (EPA), correspondientes al primer trimestre de 2025.
 
 El proyecto combina una perspectiva sociológica con técnicas de análisis estadístico y visualización de datos, orientadas a identificar patrones de desigualdad en la inserción laboral.
 
@@ -52,7 +52,7 @@ El proyecto combina una perspectiva sociológica con técnicas de análisis esta
 
 Instituto Nacional de Estadística (INE).
 
-Encuesta de Población Activa (EPA), 2025.
+Encuesta de Población Activa (EPA), primer trimestre de 2025.
 
 https://www.ine.es/
 
