@@ -1,6 +1,6 @@
 # Informes de investigación
 
-Esta carpeta contiene los documentos del proyecto **Desigualdad en el mercado de trabajo español por región de nacimiento**, basado en la Encuesta de Población Activa (EPA) de 2025.
+Esta carpeta contiene los documentos del proyecto **Desigualdad en el mercado de trabajo español por región de nacimiento**, basado en la Encuesta de Población Activa (EPA) primer trimestre de 2025.
 
 ## Documentos
 
